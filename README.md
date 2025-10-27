@@ -20,9 +20,9 @@ Blessed skills to give your Claude some weird superpowers. A collection of quirk
 
 **示例效果：**
 
-输入文章：[The Second Half](https://ysymyth.github.io/The-Second-Half/) - 关于 AI 强化学习突破的技术文章
-
-生成结果：[交互式双语阅读器](https://claude.ai/public/artifacts/6c7a7305-22fc-4598-99cc-cdd130918204)
+- 输入文章：[The Second Half](https://ysymyth.github.io/The-Second-Half/) - 关于 AI 强化学习突破的技术文章
+- 生成过程：[查看完整对话](https://claude.ai/share/36aac2c8-e6f3-4c5d-acd3-29b89f3c388d)
+- 生成结果：[交互式双语阅读器](https://claude.ai/public/artifacts/6c7a7305-22fc-4598-99cc-cdd130918204)
 
 ![Bilingual Reader 效果展示](./assets/BilingualContentViewer.png)
 
