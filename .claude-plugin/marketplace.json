@@ -1,0 +1,22 @@
+{
+  "name": "pandazki-skills-marketplace",
+  "owner": {
+    "name": "Pandazki",
+    "email": "onlrrr@gmail.com"
+  },
+  "metadata": {
+    "description": "Pandazki's specialized skills marketplace",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "bilingual-content-analyzer",
+      "description": "Convert any content into a bilingual version with Chinese; if the input is in Chinese, generate a Chinese-English bilingual output and use AI for insight analysis.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./bilingual-content-analyzer"
+      ]
+    }
+  ]
+}
