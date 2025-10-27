@@ -1,0 +1,35 @@
+# System files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# Test files and outputs
+demo*.json
+demo*.html
+demo*.txt
+generate_demo*.py
+*-viewer.html
+test*.json
+test*.html
+
+# Documentation drafts
+*-review.md
+*-update*.md
+
+# Editor
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary
+*.tmp
+*.bak

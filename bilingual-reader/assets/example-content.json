@@ -1,0 +1,69 @@
+{
+  "title": {
+    "primary": "Custom Content Example",
+    "secondary": "自定义内容示例"
+  },
+  "metadata": {
+    "primaryLanguage": "English",
+    "secondaryLanguage": "中文"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "primary": "This is an example of custom injected content. You can replace this with your own bilingual content.",
+      "secondary": "这是自定义注入内容的示例。您可以用自己的双语内容替换它。"
+    },
+    {
+      "id": "p2",
+      "primary": "The secondary language appears directly below the primary text, similar to Immersive Translate. This makes reading more natural while keeping the translation accessible.",
+      "secondary": "次要语言直接出现在主要文本下方，类似于沉浸式翻译。这使阅读更加自然，同时保持翻译的可访问性。"
+    },
+    {
+      "id": "p3",
+      "primary": "AI insights are displayed on the right side, synchronized with the content as you scroll. They provide analysis, observations, questions, and suggestions.",
+      "secondary": "AI 洞察显示在右侧，随着滚动与内容同步。它们提供分析、观察、问题和建议。"
+    }
+  ],
+  "insights": [
+    {
+      "type": "observation",
+      "content": "This paragraph demonstrates the inline bilingual display mode, which is the core feature of this viewer.",
+      "paragraphRange": { "start": "p1" }
+    },
+    {
+      "type": "analysis",
+      "content": "The first two paragraphs work together to introduce the viewer's features. Notice how insights can span multiple paragraphs.",
+      "paragraphRange": { "start": "p1", "end": "p2" }
+    },
+    {
+      "type": "suggestion",
+      "content": "Try hovering over this insight to see the corresponding paragraphs highlight on the left.",
+      "paragraphRange": { "start": "p2" }
+    },
+    {
+      "type": "question",
+      "content": "How does scroll synchronization improve the reading experience? As you scroll the content, relevant insights automatically come into view.",
+      "paragraphRange": { "start": "p2", "end": "p3" }
+    },
+    {
+      "type": "observation",
+      "content": "The final paragraph explains the insight system itself, creating a meta-level explanation.",
+      "paragraphRange": { "start": "p3" }
+    }
+  ],
+  "summary": {
+    "primary": "此示例演示如何将自定义内容注入双语查看器，实现多段落洞察和滚动同步功能。",
+    "secondary": "此示例演示如何将自定义内容注入双语查看器，实现多段落洞察和滚动同步功能。"
+  },
+  "globalAnalysis": [
+    {
+      "title": "Usage Pattern",
+      "content": "Content can be injected either before page load via window.BILINGUAL_CONTENT or dynamically using window.updateContent()."
+    },
+    {
+      "title": "New Features",
+      "content": "This version supports insights that span multiple paragraphs, bidirectional highlighting, and automatic scroll synchronization between content and insights."
+    }
+  ],
+  "rawContent": "Example source text:\n\nThis is where you would place the original, unprocessed content.\nFor web articles, consider using a URL reference instead:\n\nOriginal article: https://example.com/article\n\nNote: This viewer contains a translated and analyzed version.\nTo view the complete original with formatting and images, visit the URL above.\n\n本双语查看器包含翻译和分析版本。\n要查看包含完整格式和图片的原始内容，请访问上方链接。"
+}

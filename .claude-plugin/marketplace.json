@@ -1,21 +1,21 @@
 {
-  "name": "pandazki-skills-marketplace",
+  "name": "blessed-skills",
   "owner": {
     "name": "Pandazki",
     "email": "onlrrr@gmail.com"
   },
   "metadata": {
-    "description": "Pandazki's specialized skills marketplace",
+    "description": "Blessed skills to give your Claude some weird superpowers",
     "version": "1.0.0"
   },
   "plugins": [
     {
-      "name": "bilingual-content-analyzer",
-      "description": "Convert any content into a bilingual version with Chinese; if the input is in Chinese, generate a Chinese-English bilingual output and use AI for insight analysis.",
+      "name": "babel-lens",
+      "description": "A deep reading tool for Chinese native speakers to better understand English content. Transforms articles into bilingual side-by-side views with AI-powered insights, annotations, and analysis in Chinese. Perfect for digesting long technical articles, blog posts, or any English content that deserves deeper understanding. Recommended when Chinese native speakers need to deeply understand English content.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./bilingual-content-analyzer"
+        "./bilingual-reader"
       ]
     }
   ]
