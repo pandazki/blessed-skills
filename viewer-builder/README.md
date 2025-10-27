@@ -1,6 +1,6 @@
-# Bilingual Viewer - Build Tool
+# Viewer Builder
 
-This is the build tool project for the bilingual content viewer used by the `bilingual-reader` skill.
+Build tool for generating the interactive bilingual viewer used by the `bilingual-reader` skill.
 
 ## Purpose
 
@@ -23,7 +23,7 @@ npx parcel build index.html --dist-dir dist --no-source-maps
 npx html-inline dist/index.html > bundle.html
 
 # Copy to skill assets
-cp bundle.html ../bilingual-content-analyzer/assets/viewer.html
+cp bundle.html ../bilingual-reader/assets/viewer.html
 ```
 
 ## Tech Stack

@@ -18,6 +18,16 @@ Blessed skills to give your Claude some weird superpowers. A collection of quirk
 
 适合阅读英文技术文档、博客、长文等任何需要深度理解的内容。
 
+**示例效果：**
+
+输入文章：[The Second Half](https://ysymyth.github.io/The-Second-Half/) - 关于 AI 强化学习突破的技术文章
+
+生成结果：[交互式双语阅读器](https://claude.ai/public/artifacts/6c7a7305-22fc-4598-99cc-cdd130918204)
+
+![Bilingual Reader 效果展示](./assets/BilingualContentViewer.png)
+
+左侧英中对照阅读，右侧 AI 洞察同步滚动，支持段落高亮联动。
+
 [查看详细文档](./bilingual-reader/SKILL.md)
 
 ---
